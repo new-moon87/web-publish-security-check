@@ -19,6 +19,8 @@ new-moon87/web-publish-security-check
 
 같은 계정으로 쓰는 채팅, Cowork, Claude Code 에 함께 들어갑니다. 버튼 이름은 화면 언어에 따라 조금 다를 수 있습니다. 학교·기관 조직 계정이면 관리자가 이 기능을 막아 두었을 수 있습니다.
 
+채팅에서 스킬을 쓰려면 코드 실행이 켜져 있어야 합니다. 개인 계정은 **설정 → Capabilities** 의 **Code execution and file creation**(Create and edit files 로 보일 수도 있음)을 켭니다.
+
 ### Claude Code 에서
 
 Claude Code 를 열고 아래 한 줄을 입력합니다(Claude Code v2.1.337 이상).
@@ -45,7 +47,7 @@ Node.js 가 필요합니다. `skills` 는 Anthropic 공식 도구가 아닌 공�
 
 ### 파일로 직접 올리기
 
-[web-publish-security-check.zip](https://github.com/new-moon87/web-publish-security-check/raw/main/dist/web-publish-security-check.zip) 을 받아, Claude 앱 **Customize → Skills → + → Upload a skill** 에 올립니다. 이 방법은 새 버전이 나와도 자동으로 바뀌지 않으니, 위의 주소 한 줄 방법을 먼저 권합니다.
+[web-publish-security-check.zip](https://github.com/new-moon87/web-publish-security-check/raw/main/dist/web-publish-security-check.zip) 을 받아, Claude 앱 **사용자 지정(Customize) → 스킬(Skills) → Add → Upload skill** 로 올립니다(메뉴에 Upload skill 이 없으면 **Upload plugin**). 이 방법은 새 버전이 나와도 자동으로 바뀌지 않으니, 위의 주소 한 줄 방법을 먼저 권합니다.
 
 ## 쓰는 법
 
@@ -65,7 +67,7 @@ Node.js 가 필요합니다. `skills` 는 Anthropic 공식 도구가 아닌 공�
 
 ## 업데이트
 
-새 버전을 낼 때 `.claude-plugin/plugin.json` 의 `version` 을 올립니다. Claude 앱에서 추가한 마켓플레이스는 Claude Code 에서 자동 업데이트가 기본으로 켜져 있습니다. 터미널에서 바로 받으려면:
+새 버전을 낼 때 `.claude-plugin/plugin.json` 의 `version` 을 올립니다. Claude 앱에서 추가한 플러그인은 새 버전이 저절로 들어오고, 바로 받으려면 플러그인 화면의 **Check for updates** 를 누릅니다. Claude 앱에서 추가한 마켓플레이스는 Claude Code 에서도 자동 업데이트가 기본으로 켜져 있습니다. 터미널로 추가했다면 자동 업데이트가 꺼져 있으니 이렇게 받습니다:
 
 ```
 claude plugin marketplace update web-publish-security-check
