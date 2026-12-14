@@ -1,0 +1,11 @@
+{
+  "name": "web-publish-security-check",
+  "version": "1.1.0",
+  "description": "웹 앱을 배포하기 전에 기술 보안·운영 안정성·한국 법규 3개 축으로 점검하는 스킬 (법령 기준일 2026-12-14)",
+  "author": {
+    "name": "Lee-wonrae"
+  },
+  "homepage": "https://github.com/new-moon87/web-publish-security-check",
+  "repository": "https://github.com/new-moon87/web-publish-security-check",
+  "keywords": ["security", "privacy", "deploy", "korea-law", "vibe-coding"]
+}

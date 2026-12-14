@@ -1,0 +1,14 @@
+{
+  "name": "web-publish-security-check",
+  "owner": {
+    "name": "Lee-wonrae"
+  },
+  "description": "배포 전 보안·개인정보 점검 스킬 한 개를 담은 마켓플레이스",
+  "plugins": [
+    {
+      "name": "web-publish-security-check",
+      "source": "./",
+      "description": "웹 앱을 배포하기 전에 기술 보안·운영 안정성·한국 법규 3개 축으로 점검하는 스킬 (법령 기준일 2026-12-14)"
+    }
+  ]
+}
